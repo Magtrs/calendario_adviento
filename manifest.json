@@ -1,0 +1,19 @@
+{
+  "name": "18 días contigo · Diciembre 2026",
+  "short_name": "18 días contigo",
+  "description": "Calendario de adviento con 18 cartitas, canciones y detalles para ti.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0e1f19",
+  "theme_color": "#0d1d17",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
